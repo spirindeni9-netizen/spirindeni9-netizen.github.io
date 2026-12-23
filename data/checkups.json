@@ -1,0 +1,107 @@
+{
+ "updated": "2026-12-07",
+ "source": "t.me/work_HelloDoc",
+ "note": "Проверять раз в неделю: акции живут ~2 недели",
+ "items": [
+  {
+   "id": "weak",
+   "name": "Хроническая слабость",
+   "price": 4250,
+   "old": 8351,
+   "bonus": 1380,
+   "period": "2026-12-02..2026-12-16",
+   "active": true,
+   "cart": "https://hellodoc.app/s/vxpsb/"
+  },
+  {
+   "id": "kidneys",
+   "name": "Проблемы с почками",
+   "price": 1890,
+   "old": 4040,
+   "bonus": 450,
+   "period": "2026-11-25..2026-12-09",
+   "active": true,
+   "cart": null
+  },
+  {
+   "id": "liver",
+   "name": "Заболевания печени",
+   "price": 2290,
+   "old": 5075,
+   "bonus": 750,
+   "period": "2026-12-09..2026-12-23",
+   "active": true,
+   "cart": "https://hellodoc.app/s/4qczs/"
+  },
+  {
+   "id": "base",
+   "name": "Базовый, 50 показателей",
+   "price": 1990,
+   "old": 4530,
+   "bonus": 497,
+   "period": "постоянный",
+   "active": true,
+   "cart": "https://hellodoc.app/s/w3zwk/"
+  },
+  {
+   "id": "stress",
+   "name": "Оценка стресса и выгорания",
+   "price": null,
+   "old": null,
+   "bonus": 887,
+   "period": "скоро",
+   "active": false,
+   "cart": "https://hellodoc.app/s/c6tcu/"
+  },
+  {
+   "id": "complex",
+   "name": "Комплексный, 60 показателей",
+   "price": 6990,
+   "old": 15200,
+   "bonus": 1747,
+   "period": "2026-11-18..2026-12-02",
+   "active": false,
+   "cart": "https://hellodoc.app/s/cvpkj/"
+  },
+  {
+   "id": "colds",
+   "name": "Частые простуды",
+   "price": 4190,
+   "old": 8005,
+   "bonus": 1047,
+   "period": "2026-11-11..2026-11-25",
+   "active": false,
+   "cart": "https://hellodoc.app/s/n8c39/"
+  },
+  {
+   "id": "sugar",
+   "name": "Сахарный диабет",
+   "price": 3390,
+   "old": 7685,
+   "bonus": 847,
+   "period": "2026-11-04..2026-11-18",
+   "active": false,
+   "cart": "https://hellodoc.app/s/5hpcg/"
+  },
+  {
+   "id": "hair",
+   "name": "Волосы и ногти",
+   "price": 4490,
+   "old": 10325,
+   "bonus": 794,
+   "period": "ноябрь",
+   "active": false,
+   "cart": "https://hellodoc.app/s/bfp5v/"
+  },
+  {
+   "id": "weight",
+   "name": "Снижение веса",
+   "price": 9990,
+   "old": 22900,
+   "bonus": 3200,
+   "period": "октябрь",
+   "active": false,
+   "cart": null
+  }
+ ]
+}

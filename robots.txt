@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /fonts.html
+Disallow: /fonts2.html
