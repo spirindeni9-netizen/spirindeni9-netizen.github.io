@@ -8,15 +8,15 @@
 <meta property="og:title" content="Что из этого про тебя? Тест за минуту">
 <meta property="og:description" content="Отметь, что совпадает, и за минуту узнай, какой чекап тебе нужен. Расшифровка бесплатно, 20 000 бонусов новым.">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://spirindeni9-netizen.github.io/assets/img/og.jpg?v=2">
+<meta property="og:image" content="https://neuro-hackk.vercel.app/assets/img/og.jpg?v=2">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Что из этого про тебя? Тест за минуту">
 <meta name="twitter:description" content="Отметь, что совпадает, и за минуту узнай, какой чекап тебе нужен.">
-<meta name="twitter:image" content="https://spirindeni9-netizen.github.io/assets/img/og.jpg?v=2">
+<meta name="twitter:image" content="https://neuro-hackk.vercel.app/assets/img/og.jpg?v=2">
 <meta name="theme-color" content="#F2EDE1">
 <!-- TODO: после деплоя сделать og:image абсолютным URL. -->
-<link rel="canonical" href="https://spirindeni9-netizen.github.io/">
-<meta property="og:url" content="https://spirindeni9-netizen.github.io/">
+<link rel="canonical" href="https://neuro-hackk.vercel.app/">
+<meta property="og:url" content="https://neuro-hackk.vercel.app/">
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
 <link rel="apple-touch-icon" sizes="180x180" href="/assets/img/apple-touch-icon.png">
@@ -851,8 +851,8 @@
     <div class="wrap">
       <p>Не является медицинской рекомендацией. Проконсультируйтесь со специалистом. Информация о программах и скидках носит справочный характер; актуальные условия в приложении.</p>
       <div class="links">
-        <a href="/privacy.html">Политика конфиденциальности</a>
-        <a href="/privacy.html#cookies">Согласие на обработку данных</a>
+        <a href="/privacy">Политика конфиденциальности</a>
+        <a href="/privacy#cookies">Согласие на обработку данных</a>
         <!-- При платном размещении: «Реклама. ООО … ИНН …» + erid -->
       </div>
     </div>
@@ -983,12 +983,14 @@
   function result(){
     bar.style.width='100%';
     var key=pick(), p=PLAN[key];
+    var days = p.until ? Math.ceil((new Date(p.until+'T23:59:59') - new Date())/86400000) : 0;
+    var promo = !!(p.until && days > 0);
     body.innerHTML='<div class="quiz-result">'
       +'<h3><em class="accent">Именно тебе:</em> '+p.name+'</h3>'
       +'<p>'+p.why+'</p>'
-      +(p.price?'<div class="quiz-price"><span id="quizNum">0</span> ₽<s>'+fmt(p.old)+' ₽</s></div>':'<p style="font-size:1rem;color:var(--muted);margin:0 0 10px">Актуальная цена в приложении</p>')
+      +((promo && p.price)?'<div class="quiz-price"><span id="quizNum">0</span> ₽<s>'+fmt(p.old)+' ₽</s></div>':'<p style="font-size:1rem;color:var(--muted);margin:0 0 10px">Актуальная цена в приложении</p>')
       +(chosen.length?'<p style="font-size:.9rem;color:#4F4E4A;margin:0 0 6px">Твои пункты: '+chosen.join(', ')+'</p>':'')+'<p style="font-size:.9rem;color:#4F4E4A;margin:0 0 6px">'+p.inside+'</p>'
-      +(p.until?'<p style="font-size:.82rem;color:var(--muted);margin:0 0 14px">Статус: <span class="status-hl">'+p.status+', осталось '+Math.max(0,Math.ceil((new Date(p.until)-new Date())/86400000))+' дн.</span> Цена в приложении Hello, Doc!.</p>':'<p style="font-size:.82rem;color:var(--muted);margin:0 0 14px">Статус: '+p.status+'. Цена в приложении Hello, Doc!.</p>')
+      +(promo?'<p style="font-size:.82rem;color:var(--muted);margin:0 0 14px">Статус: <span class="status-hl">'+p.status+', осталось '+days+' дн.</span> Цена в приложении Hello, Doc!.</p>':'<p style="font-size:.82rem;color:var(--muted);margin:0 0 14px">Акция окончена. Актуальная цена в приложении Hello, Doc!.</p>')
       +'<p style="margin:0 0 14px">Расшифровка в приложении бесплатно · 20\u00A0000 бонусов новым</p>'
       +'<a class="btn btn-primary" data-install href="#install">Скачать и записаться</a>'
       +'<p class="quiz-fine">Это не диагноз и не назначение. Список анализов можно обсудить с дежурным врачом в приложении, бесплатно.</p>'
@@ -1220,7 +1222,7 @@
 </script>
 
   <div class="cookie" id="cookieBar" role="dialog" aria-label="Cookies">
-    <span>Используем cookies для аналитики. <a href="/privacy.html#cookies">Подробнее</a></span>
+    <span>Используем cookies для аналитики. <a href="/privacy#cookies">Подробнее</a></span>
     <button type="button" id="cookieOk">Ок</button>
   </div>
 <script>
